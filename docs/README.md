@@ -1,6 +1,6 @@
 # OctoAcme Project Management Docs
 
-This directory centralizes OctoAcme's project management process documents. Each document describes how we plan, execute, release, and improve work across teams. Use this README as the single source of navigation for process documentation and to understand the purpose of each doc.
+This directory centralizes OctoAcme's project management process documents. Each document describes how we plan, execute, release, and improve work across teams. Use this README as the single source of truth for program-level process artifacts.
 
 Docs:
 
